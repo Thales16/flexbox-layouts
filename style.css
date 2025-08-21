@@ -1,0 +1,236 @@
+* {
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+
+header {
+    padding: 10px 50px;
+    background-color: #da0606;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+
+nav[aria-label="Main Navigation"] {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.logo {
+    padding: 5px 10px;
+    display: block;
+}
+
+.logo img {
+    height: 40px;
+    display: block;
+}
+
+
+span {
+    flex-grow: 1;
+    border: solid 1px #da0606;
+    height: 2px;
+    margin: 0 10px;
+}
+
+
+.top-links ul {
+    display: flex;
+    gap: 30px; 
+}
+
+.navlink:link,
+.navlink:visited {
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.navlink.active {
+    font-weight: bold;
+}
+
+
+.main-content {
+    padding: 20px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+    border: 1px solid black;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 30px;
+    border: 1px solid black;
+}
+
+h1,
+h2 {
+    color: #da0606;
+}
+
+
+.float-section-container {
+    overflow: hidden;
+    border: 1px solid black;
+    padding: 10px;
+    background-color: #e5e5e5;
+    margin-bottom: 20px;
+}
+
+.float-section-container .floated-element-image {
+    max-width: 40%;
+    height: auto;
+    border: 1px solid black;
+    background-color: #f5e4d1;
+    padding: 5px;
+}
+
+.float-section-container.right .floated-element-image {
+    float: right;
+    margin-left: 15px;
+}
+
+.float-section-container.left .floated-element-image {
+    float: left;
+    margin-right: 15px;
+}
+
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.flex-item-stadium {
+    width: 48%; 
+    padding: 10px;
+    border: 1px solid black;
+    background-color: #f5e4d1;
+    overflow: hidden;
+}
+
+.stadium-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border: 1px solid black;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.cleared-element-container {
+    border: 1px solid black;
+    padding: 20px;
+    background-color: #e5e5e5;
+    margin-bottom: 20px;
+    clear: both;
+}
+
+.stadium-facts-title {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.cleared-element-content ul {
+    columns: 2;
+    column-gap: 30px;
+    list-style-type: none;
+}
+
+.cleared-element-content li {
+    margin-bottom: 8px;
+    break-inside: avoid;
+}
+
+
+footer {
+    background-color: #da0606;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    clear: both;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 15px;
+}
+
+footer ul {
+    display: flex;
+    gap: 30px;
+}
+
+
+.gallery-main-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+
+.gallery-left-column {
+    display: flex;
+    flex-direction: column; 
+    padding: 20px;
+    border: 1px solid black;
+    background-color: #ffffff;
+    min-width: 200px;
+}
+
+.gallery-left-column h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.gallery-left-column ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.gallery-left-column a {
+    color: #da0606;
+    font-weight: bold;
+}
+
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px; 
+    padding: 10px;
+    border: 1px solid black;
+    background-color: #f5e4d1;
+    flex-grow: 1; 
+    justify-content: flex-start; 
+}
+
+
+.gallery-item {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border: 1px solid #333;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #da0606;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    z-index: 1000;
+}
